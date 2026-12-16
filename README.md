@@ -18,17 +18,9 @@
 
 ### 🛠 Tech Stack
 
-**Languages:**
-![C++](https://shields.io)
-![TypeScript](https://shields.io)
-![Bash](https://shields.io)
-
-**Frameworks, Tools & OS:**
-![CMake](https://shields.io)
-![Qt](https://shields.io)
-![Linux](https://shields.io)
-![Git](https://shields.io)
-
+[![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://en.cppreference.com/w/cpp)
+[![Qt 5](https://img.shields.io/badge/Qt-5-41CD52.svg)](https://www.qt.io/)
+[![CMake 3.16+](https://img.shields.io/badge/CMake-3.16%2B-064F8C.svg)](https://cmake.org/)
 ---
 
 ### 📌 Featured Projects
