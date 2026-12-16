@@ -30,6 +30,5 @@
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  [![]](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=overlapped&theme=solarized_dark)
-</div>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=overlapped&theme=solarized_dark)
+
