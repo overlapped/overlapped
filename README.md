@@ -3,7 +3,7 @@
   <h3>C++ Software Engineer • Systems & Desktop Development • IT Writer</h3>
   
   <p>
-    <img src="https://komarev.com" alt="Profile views" />
+    ![](https://komarev.com/ghpvc/?username=overlapped)
   </p>
 </div>
 
@@ -39,5 +39,5 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://vercel.app" alt="Profile Details" />
+  ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=overlapped&theme=solarized_dark)
 </div>
